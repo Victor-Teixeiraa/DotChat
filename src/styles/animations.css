@@ -1,0 +1,121 @@
+/* ========================================
+   SCROLL REVEAL ANIMATIONS
+   Inspired by perfectfue.com.br/site
+   ======================================== */
+
+/* Base animation states - elementos começam invisíveis */
+.animate-on-scroll {
+    opacity: 0;
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+/* Animação de fade-in simples */
+.fade-in {
+    opacity: 0;
+    transition: opacity 0.8s ease-out;
+}
+
+.fade-in.animated {
+    opacity: 1;
+}
+
+/* Slide from bottom */
+.slide-up {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.slide-up.animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Slide from left */
+.slide-right {
+    opacity: 0;
+    transform: translateX(-60px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.slide-right.animated {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Slide from right */
+.slide-left {
+    opacity: 0;
+    transform: translateX(60px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.slide-left.animated {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Zoom in effect */
+.zoom-in {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.zoom-in.animated {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Scale up effect */
+.scale-up {
+    opacity: 0;
+    transform: scale(0.95);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.scale-up.animated {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Delays para efeito cascata */
+.delay-100 {
+    transition-delay: 0.1s;
+}
+
+.delay-200 {
+    transition-delay: 0.2s;
+}
+
+.delay-300 {
+    transition-delay: 0.3s;
+}
+
+.delay-400 {
+    transition-delay: 0.4s;
+}
+
+.delay-500 {
+    transition-delay: 0.5s;
+}
+
+.delay-600 {
+    transition-delay: 0.6s;
+}
+
+/* Prevenção de flash em telas pequenas */
+@media (prefers-reduced-motion: reduce) {
+
+    .animate-on-scroll,
+    .fade-in,
+    .slide-up,
+    .slide-right,
+    .slide-left,
+    .zoom-in,
+    .scale-up {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
